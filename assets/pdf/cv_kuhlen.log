@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.1)  4 DEC 2026 09:24
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.1)  4 DEC 2026 09:45
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -508,7 +508,7 @@ texmf-dist/fonts/type1/public/libertinus-type1/LibertinusSerif-BoldItalic.pfb><
 /opt/texlive/texdir/texmf-dist/fonts/type1/public/libertinus-type1/LibertinusSe
 rif-Italic.pfb></opt/texlive/texdir/texmf-dist/fonts/type1/public/libertinus-ty
 pe1/LibertinusSerif-Regular.pfb>
-Output written on cv_kuhlen.pdf (2 pages, 492446 bytes).
+Output written on cv_kuhlen.pdf (2 pages, 492443 bytes).
 PDF statistics:
  88 PDF objects out of 1000 (max. 8388607)
  66 compressed objects within 1 object stream
