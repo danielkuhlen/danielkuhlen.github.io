@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.1)  17 NOV 2026 22:31
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.1)  4 DEC 2026 09:24
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -450,11 +450,11 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/n' will be
-(Font)              scaled to size 9.0pt on input line 180.
+(Font)              scaled to size 9.0pt on input line 183.
 LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/b/n' will be
-(Font)              scaled to size 9.0pt on input line 180.
+(Font)              scaled to size 9.0pt on input line 183.
 LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/b/it' will be
-(Font)              scaled to size 9.0pt on input line 180.
+(Font)              scaled to size 9.0pt on input line 183.
  [1
 
 {/opt/texlive/texdir/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/opt/texlive
@@ -466,7 +466,7 @@ e/texdir/texmf-dist/fonts/enc/dvips/libertinus-type1/lbn1_sncvby.enc}{/opt/texl
 ive/texdir/texmf-dist/fonts/enc/dvips/libertinus-type1/lbn1_mfadfl.enc}{/opt/te
 xlive/texdir/texmf-dist/fonts/enc/dvips/libertinus-type1/lbn1_opzo24.enc}]
 LaTeX Font Info:    Trying to load font information for TS1+LibertinusSerif-TLF
- on input line 245.
+ on input line 248.
 
 (/opt/texlive/texdir/texmf-dist/tex/latex/libertinus-type1/TS1LibertinusSerif-T
 LF.fd
@@ -474,13 +474,13 @@ File: TS1LibertinusSerif-TLF.fd 2024/09/22 (autoinst) Font definitions for TS1/
 LibertinusSerif-TLF.
 )
 LaTeX Font Info:    Font shape `TS1/LibertinusSerif-TLF/m/n' will be
-(Font)              scaled to size 10.95pt on input line 245.
+(Font)              scaled to size 10.95pt on input line 248.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `LibertinusSerif-TLF' (encoding: TS1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/scit' will be
-(Font)              scaled to size 10.95pt on input line 275.
+(Font)              scaled to size 10.95pt on input line 278.
  [2{/opt/texlive/texdir/texmf-dist/fonts/enc/dvips/libertinus-type1/lbn1_rlktsf
 .enc}{/opt/texlive/texdir/texmf-dist/fonts/enc/dvips/libertinus-type1/lbn1_ihkz
 ot.enc}] (./cv_kuhlen.aux)
@@ -492,11 +492,11 @@ Package rerunfilecheck Info: File `cv_kuhlen.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 15225 strings out of 467050
- 271685 string characters out of 5408429
- 702555 words of memory out of 5000000
+ 15231 strings out of 467050
+ 271886 string characters out of 5408429
+ 703555 words of memory out of 5000000
  44316 multiletter control sequences out of 15000+600000
- 702443 words of font info for 140 fonts, out of 8000000 for 9000
+ 702981 words of font info for 144 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  77i,7n,87p,1006b,480s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </opt/texlive/texdir/texmf-dist/fonts/type1/public/fontawesome5/FontAwesome5F
@@ -508,7 +508,7 @@ texmf-dist/fonts/type1/public/libertinus-type1/LibertinusSerif-BoldItalic.pfb><
 /opt/texlive/texdir/texmf-dist/fonts/type1/public/libertinus-type1/LibertinusSe
 rif-Italic.pfb></opt/texlive/texdir/texmf-dist/fonts/type1/public/libertinus-ty
 pe1/LibertinusSerif-Regular.pfb>
-Output written on cv_kuhlen.pdf (2 pages, 491889 bytes).
+Output written on cv_kuhlen.pdf (2 pages, 492446 bytes).
 PDF statistics:
  88 PDF objects out of 1000 (max. 8388607)
  66 compressed objects within 1 object stream
