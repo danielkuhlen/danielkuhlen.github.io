@@ -27,8 +27,7 @@ nav_order: 3
   .wp-entry {
     margin-bottom: 2rem;
   }
-  .wp-entry h3,
-  .wp-entry-featured h3 {
+  .wp-entry h3 {
     font-size: 1.05rem;
     font-weight: normal;
     margin-bottom: 0.2rem;
@@ -40,8 +39,7 @@ nav_order: 3
   .wp-entry h3 a:hover {
     color: var(--global-theme-color);
   }
-  .wp-entry .wp-status,
-  .wp-entry-featured .wp-status {
+  .wp-entry .wp-status {
     font-size: 0.9rem;
     color: var(--global-text-color-light);
     margin-top: 0.4rem;
@@ -58,45 +56,48 @@ nav_order: 3
     text-align: justify;
     color: var(--global-text-color);
   }
-  .wp-entry-featured {
-    margin-bottom: 2rem;
+  .wp-details summary {
+    display: inline-block;
+    cursor: pointer;
+    list-style: none;
+    font-size: 0.8rem;
+    padding: 0.1rem 0.6rem;
+    border: 1px solid var(--global-theme-color);
+    border-radius: 0.2rem;
+    color: var(--global-theme-color);
+    user-select: none;
   }
-  .wp-entry-featured .wp-content-row {
-    display: flex;
-    gap: 1.5rem;
-    align-items: center;
+  .wp-details summary::-webkit-details-marker {
+    display: none;
+  }
+  .wp-details summary::after {
+    content: " \25BE";
+  }
+  .wp-details[open] summary::after {
+    content: " \25B4";
+  }
+  .wp-details summary:hover,
+  .wp-details[open] summary {
+    background-color: var(--global-theme-color);
+    color: var(--global-bg-color);
+  }
+  .wp-details .wp-abstract {
     margin-top: 0.75rem;
-  }
-  .wp-entry-featured .wp-image {
-    flex: 0 0 40%;
-    max-width: 40%;
-  }
-  .wp-entry-featured .wp-image img {
-    width: 100%;
-    border-radius: 0;
-    box-shadow: none;
-  }
-  .wp-entry-featured .wp-text {
-    flex: 1;
-  }
-  .wp-entry-featured .wp-abstract {
-    font-size: 0.9rem;
-    line-height: 1.5;
-    text-align: justify;
-    color: var(--global-text-color);
-  }
-  @media (max-width: 767px) {
-    .wp-entry-featured .wp-content-row {
-      flex-direction: column;
-    }
-    .wp-entry-featured .wp-image {
-      flex: none;
-      max-width: 100%;
-    }
   }
 </style>
 
 <div class="wp-section">
+
+<h2>Working Papers</h2>
+
+<div class="wp-entry">
+  <h3>Does State Violence Legitimize Authoritarian Rule? Evidence from the Salvadoran Gang Crackdown</h3>
+  <div class="wp-authors">Single-authored &middot; <em>Draft available upon request</em></div>
+  <details class="wp-details">
+    <summary>Abstract</summary>
+    <p class="wp-abstract">Does state violence legitimize authoritarian rule? Recent work contrasts a common view that autocrats use repression not only to eliminate threats, but also to build support. I extend the legitimation logic of repression beyond political opponents, arguing that in high-crime settings state violence against organized criminal groups builds support for autocrats when it delivers security. I study the Salvadoran Gang Crackdown (SGC), which suspended civil rights and jailed over 1.3% of the population. First, I use gang-control data and NASA nighttime lights as a public-safety proxy to estimate the crackdown’s effect. Second, I link these local safety changes to geocoded survey data. The SGC caused an 11.55% larger increase in nighttime lights in historically high-violence areas, and local safety gains are positively associated with support for authoritarian rule. The findings indicate how coercive governance earns durable legitimacy in high-violence settings when it improves bystanders’ living conditions.</p>
+  </details>
+</div>
 
 <h2>Work in Progress</h2>
 
